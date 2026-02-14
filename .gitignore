@@ -1,0 +1,10 @@
+__pycache__/
+venv/
+.env
+*.pyc
+*.pkl
+*.csv
+*.xlsx
+*.zip
+*.tar
+.DS_Store
